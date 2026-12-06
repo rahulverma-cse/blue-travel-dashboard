@@ -1,0 +1,75 @@
+.layout {
+  min-height: 100vh;
+  background-color: #F1F5F9;
+  color: #173349;
+}
+
+.skipLink {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 50;
+  background-color: #13364C;
+  color: #FFFFFF;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skipLink:focus {
+  left: 12px;
+  outline: 2px solid #176B9B;
+  outline-offset: 2px;
+}
+
+.mainColumn {
+  min-width: 0;
+}
+
+.content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.overviewSection {
+  scroll-margin-top: 20px;
+}
+
+.pageHeader {
+  margin-bottom: 18px;
+}
+
+.pageTitle {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  color: #173349;
+  line-height: 1.2;
+}
+
+.pageSubtitle {
+  margin: 6px 0 0;
+  font-size: 13px;
+  font-weight: 400;
+  color: #52697B;
+}
+
+@media (min-width: 768px) {
+  .mainColumn {
+    margin-left: 172px;
+  }
+
+  .content {
+    padding: 22px 28px 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mainColumn {
+    margin-left: 224px;
+  }
+}

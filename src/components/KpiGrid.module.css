@@ -1,0 +1,42 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 16px 12px 18px;
+  min-height: 93px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.label {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 400;
+  color: #52697B;
+}
+
+.value {
+  margin: 12px 0 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #173349;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .value {
+    font-size: 22px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

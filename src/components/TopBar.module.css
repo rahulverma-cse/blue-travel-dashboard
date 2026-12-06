@@ -1,0 +1,137 @@
+.header {
+  position: relative;
+  background-color: #FFFFFF;
+  z-index: 15;
+}
+
+.desktopBar {
+  display: none;
+}
+
+.mobileBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+  padding: 0 20px;
+}
+
+.mobileBrand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mobileLogo {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+}
+
+.mobileBrandText {
+  font-size: 19px;
+  font-weight: 700;
+  color: #176B9B;
+  letter-spacing: 0.01em;
+}
+
+.menuButton {
+  background: transparent;
+  border: 1px solid #DFE8EE;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #173349;
+  cursor: pointer;
+}
+
+.menuButton:hover {
+  background-color: #EAF1F6;
+}
+
+.menuButton:focus-visible {
+  outline: 2px solid #176B9B;
+  outline-offset: 2px;
+}
+
+.mobileMenu {
+  background-color: #13364C;
+  color: #FFFFFF;
+  padding: 12px 20px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.mobileNavList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mobileNavLink {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #D2E4EF;
+  text-decoration: none;
+}
+
+.mobileNavLink:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+}
+
+.mobileNavLink:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 2px;
+}
+
+.mobileNavLinkActive {
+  background-color: #176B9B;
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+.mobileMeta {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #D2E4EF;
+}
+
+@media (min-width: 768px) {
+  .mobileBar,
+  .mobileMenu {
+    display: none;
+  }
+
+  .desktopBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    padding: 0 28px;
+  }
+
+  .breadcrumb {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 400;
+    color: #173349;
+  }
+
+  .roleBadge {
+    font-size: 14px;
+    font-weight: 400;
+    color: #173349;
+  }
+}
